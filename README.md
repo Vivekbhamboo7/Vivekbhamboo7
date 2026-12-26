@@ -11,6 +11,7 @@
 - **[data-pipeline-toolkit](https://github.com/Vivekbhamboo7/data-pipeline-toolkit)** — a Python data-engineering toolkit: CSV/JSON ingestion, schema validation, data-quality checks, transformations, a parameterised SQL builder and watermark-based incremental loads. Standard library only, with 39 unit tests and a runnable demo pipeline.
 - **[etl-sales-warehouse](https://github.com/Vivekbhamboo7/etl-sales-warehouse)** — an end-to-end ETL pipeline: raw sales data cleaned and validated, loaded into a star-schema SQLite warehouse (fact + dimensions, incremental loads, reject file), with reporting queries, 16 tests and CI.
 - **[sql-practice](https://github.com/Vivekbhamboo7/sql-practice)** — 38 verified SQL queries (joins, CTEs, window functions, interview-style) on a sample e-commerce database.
+- **[supply-chain-dashboard](https://github.com/Vivekbhamboo7/supply-chain-dashboard)** — supply chain analytics: sales, inventory, shipping and supplier KPIs with SQL queries and an HTML dashboard (college project rebuilt in Dec 2026).
 - **[Minigame](https://github.com/Vivekbhamboo7/Minigame)** — a small open-source browser game collection (playable Snake with pause/resume and speed levels), built for learners and first-time contributors.
 
 ## 🎓 Background
